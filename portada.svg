@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img">
+<title>Carlos Augusto Rojas — Soporte TI y automatización</title>
+<defs><linearGradient id="bg"><stop stop-color="#081525"/><stop offset="1" stop-color="#06394b"/></linearGradient></defs>
+<rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+<path d="M850 0v73h94v43h92v-43h164M850 300v-65h94v-39h92v39h164" fill="none" stroke="#227989" stroke-width="2"/>
+<path d="M867 157h74l14-22 16 37 21-61 22 64 14-18h172" fill="none" stroke="#60e5df" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#60e5df"><circle cx="850" cy="73" r="5"/><circle cx="1036" cy="73" r="5"/><circle cx="944" cy="235" r="5"/><circle cx="1036" cy="196" r="5"/></g>
+<rect x="58" y="64" width="42" height="4" rx="2" fill="#60e5df"/>
+<g font-family="system-ui, 'Segoe UI', sans-serif"><text x="56" y="124" font-size="22" font-weight="700" fill="#88ece8" letter-spacing="3">PERFIL PROFESIONAL</text>
+<text x="54" y="188" font-size="54" font-weight="750" fill="#f4f9ff">Carlos Augusto Rojas</text>
+<text x="58" y="237" font-size="28" fill="#bce8f1">Soporte TI · Sistemas de salud · Automatización</text></g>
+</svg>
