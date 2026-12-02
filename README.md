@@ -2,7 +2,10 @@
 
 ## Acerca de mí
 
-Soy técnico de TI en AssistMedic y desarrollador independiente en Waichatt. Tengo experiencia en soporte y análisis de sistemas de salud, desarrollo y automatización de procesos y flujos de trabajo.
+Soy técnico de TI con experiencia en soporte y análisis de sistemas de salud, desarrollo y automatización de procesos.
+
+- **AssistMedic** · Brindé soporte técnico y colaboré en el análisis de sistemas de salud.
+- **Waichatt** · Trabajé como desarrollador independiente y adquirí experiencia en automatización de flujos de trabajo.
 
 ## Proyectos destacados
 
